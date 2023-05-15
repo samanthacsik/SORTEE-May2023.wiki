@@ -5,7 +5,7 @@ If you already have git configured on your computer and a GitHub account, you ca
 
 By forking and cloning this repository, you can quickly create a copy of all materials on your personal computer to work on and save. Steps for forking and cloning a repo are as follows:
 
-1. In your browser, open a GitHub repository that you'd like to fork/clone (if you're participating in the SORTEE May 2023 webinar, you'll want this repo: https://github.com/samanthacsik/SORTEE-May2023
+1. In your browser, open a GitHub repository that you'd like to fork/clone (if you're participating in the SORTEE May 2023 webinar, you'll want this repo: https://github.com/samanthacsik/SORTEE-May2023)
 
 2. Click the **Fork** button to create a copy under your own GitHub account
 
@@ -27,6 +27,13 @@ By forking and cloning this repository, you can quickly create a copy of all mat
 
 ![git](https://github.com/samanthacsik/SORTEE-May2023/assets/43836046/6f9401db-83a8-4075-8c63-45785a59cc47)
 
-7. Paste the URL in the **Repository URL:** field, then press **Tab** to autofill the **Project directory name:** (this should match the name of the repo exactly). You can **Browse** to select where you'd like to save the repository on your computer. Finally, click **Create Project**
+7. Paste the URL in the **Repository URL** field, then press **Tab** to autofill the **Project directory name** (this should match the name of the repo exactly). You can **Browse** to select where you'd like to save the repository on your computer. Finally, click **Create Project**
 
 ![paste_url](https://github.com/samanthacsik/SORTEE-May2023/assets/43836046/fe437b7e-7745-4504-a702-9cd8d975e103)
+
+8. Successfully cloning a repo means that all of the files on the remote repo are now be available on your local computer -- you should see those files in the **Files** pane:
+
+![rproj](https://github.com/samanthacsik/SORTEE-May2023/assets/43836046/8c3b052a-f9f3-428d-bb5f-b40d5ae52c10)
+
+Now we can work on/change, commit, and push files to our remote fork!
+

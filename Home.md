@@ -1,4 +1,4 @@
-## Welcome!
+# Welcome!
 
 We recognize that workshop participants (or interested parties) may be coming with different background experiences using some of the tools we reference / will be using to teach. You can find some additional short setup articles here in this wiki. 
 

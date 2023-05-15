@@ -3,7 +3,7 @@ If you already have git configured on your computer and a GitHub account, you ca
 - **forking** a repo creates your own personal copy of a GitHub repository -- that is, creates a new copy under *your* GitHub account; repositories on GitHub are referred to as *remote* repositories 
 - **cloning** a repo makes a *local* copy of a remote GitHub repository -- that is, download the contents of a repo on GitHub to your computer so that you can make changes (and eventually push those changes back to GitHub, if you'd like)
 
-By forking and cloning this repository, you can quickly create a copy of all materials on your personal computer to work on and save. Steps for forking and cloning a repo are as follows:
+By forking and cloning this repository, you can quickly create a copy of all materials on your personal computer to work on. Saving, committing, and pushing your changes back to your copy (i.e. "fork") of the repo on GitHub gives you peace of mind that your work is safe on the cloud (fear not, keyboard coffee spills!). Steps for forking and cloning a repo are as follows:
 
 1. In your browser, open a GitHub repository that you'd like to fork/clone (if you're participating in the SORTEE May 2023 webinar, you'll want this repo: https://github.com/samanthacsik/SORTEE-May2023)
 

@@ -12,4 +12,4 @@ If you don't have git/GitHub configured, you can still download the repository t
 
 You're all set to follow along! 
 
-***Note:** this is a local-only copy of the repository and it's contents -- we have not initialized this as a git repository, and it is not linked to GitHub for cloud-based versioning of files.* 
+***Note:** this is a local-only copy of the repository and its contents -- we have not initialized this as a git repository, and it is not linked to GitHub for cloud-based versioning of files.* 
